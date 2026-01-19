@@ -6,3 +6,7 @@
 * Test runner with [Marathon Labs](https://marathonlabs.io/)
 * Manage devices with [Genymotion Device Image](https://www.genymotion.com/product-device-image/)
 
+## 1. Develop Flutter app
+```
+$flutter doctor
+```
