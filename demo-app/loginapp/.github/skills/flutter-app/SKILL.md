@@ -289,6 +289,19 @@ class ProfileScreen extends StatelessWidget {
 }
 ```
 
+## 4. UI Testing with [Patrol](https://patrol.leancode.co/documentation)
+* Success cases
+* Failure cases
+
+Install
+```
+flutter pub global activate patrol_cli
+flutter pub add patrol --dev
+```
+
+Generate test case in folder `patrol_test`
+
+
 ## Best Practices
 
 ### ✅ DO
@@ -314,3 +327,4 @@ class ProfileScreen extends StatelessWidget {
 - Skip testing
 - Forget to handle edge cases
 - Deploy without thorough testing
+
